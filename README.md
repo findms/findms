@@ -10,7 +10,7 @@ Here are some ideas to get you started:
 - ⌛ I’m looking to collaborate on mobile automation projects
 - ✅ Live utility on Azure DevOps https://marketplace.visualstudio.com/items?itemName=ManishSingh.soapuiazure
 - 💬 Ask me about any query that I can help with.
-- 📫 Linkedin [https://www.linkedin.com/in/thenewbeginning/](https://www.linkedin.com/in/findmanishsingh/)
+- 📫 Linkedin https://www.linkedin.com/in/findmanishsingh/
 
 
 
