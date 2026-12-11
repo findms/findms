@@ -6,7 +6,7 @@
 Here are some ideas to get you started:
 -->
 - 🙋‍♂️ I’m Manish
-- 🔭 I’m currently learning and working on XCtest with swift
+- 🔭 I’m currently working on XCtest.
 - ⌛ I’m looking to collaborate on mobile automation projects
 - ✅ Live utility on Azure DevOps https://marketplace.visualstudio.com/items?itemName=ManishSingh.soapuiazure
 - 💬 Ask me about any query that I can help with.
